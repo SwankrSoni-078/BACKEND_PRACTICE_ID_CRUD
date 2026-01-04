@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Edit</title>
+    <link rel="stylesheet" href="/stylesheet/style.css" />
+  </head>
+
+  <body>
+    <div
+      id="main"
+      style="background-color: rgb(26, 25, 25); color: wheat; padding: 10px"
+    >
+      <div class="nav">
+        <a href="/read" style="color: blue">Read Users</a>
+      </div>
+      <h1>Update user</h1>
+      <form action="/update/<%=user._id%>" method="post">
+        <!-- name -->
+        <input
+          type="text"
+          name="name"
+          value="<%=user.name%>"
+          style="
+            background: rgba(255, 255, 255, 0.05);
+            border: 1.5px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 12px 20px;
+            color: white;
+            outline: none;
+            transition: border-color 0.3s ease;
+          "
+          onfocus="this.style.borderColor='#6366f1';"
+          onblur="this.style.borderColor='rgba(255, 255, 255, 0.1)';"
+          placeholder="name"
+        />
+        <!-- email -->
+        <input
+          type="email"
+          name="email"
+          value="<%=user.email%>"
+          placeholder="email"
+          style="
+            background: rgba(255, 255, 255, 0.05);
+            border: 1.5px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 12px 20px;
+            color: white;
+            outline: none;
+            transition: border-color 0.3s ease;
+          "
+          onfocus="this.style.borderColor='#6366f1';"
+          onblur="this.style.borderColor='rgba(255, 255, 255, 0.1)';"
+        />
+        <!-- image url -->
+        <input
+          type="text"
+          name="image"
+          value="<%=user.image%>"
+          placeholder="image url"
+          style="
+            background: rgba(255, 255, 255, 0.05);
+            border: 1.5px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 12px 20px;
+            color: white;
+            outline: none;
+            transition: border-color 0.3s ease;
+          "
+          onfocus="this.style.borderColor='#6366f1';"
+          onblur="this.style.borderColor='rgba(255, 255, 255, 0.1)';"
+        />
+        <!-- button -->
+        <input
+          type="submit"
+          value="Update User"
+          style="
+            background: transparent;
+            color: #000000;
+            padding: 10px 22px;
+            border: 2px solid #dbe296;
+            background-color: rgb(250, 250, 60);
+            border-radius: 12px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+          "
+        />
+      </form>
+    </div>
+  </body>
+</html>
